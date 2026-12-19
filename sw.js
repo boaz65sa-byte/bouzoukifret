@@ -1,7 +1,7 @@
 /* Service worker — offline: קבצים מקומיים + Essentia/Meyda מה-CDN */
 'use strict';
 
-const CACHE_STATIC = 'bouzouki-static-v64';
+const CACHE_STATIC = 'bouzouki-static-v65';
 const CACHE_CDN = 'bouzouki-cdn-v1';
 
 const PRECACHE = [
@@ -18,6 +18,7 @@ const PRECACHE = [
   './js/dromos-overrides.js',
   './js/proxy-settings.js',
   './icons/icon.svg',
+  './assets/bs-simple-logo.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable.svg',
@@ -198,3 +199,4 @@ self.addEventListener('fetch', (event) => {
     }).catch(() => caches.match(req))
   );
 });
+
